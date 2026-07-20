@@ -1,104 +1,46 @@
-# Privacy Policy
+# Privacy Policy for Sudoku
 
-**Effective date:** 2026-01-02
+**Last updated:** July 20, 2026
 
-This Privacy Policy explains how **[Developer/Company Name]** ("we", "us", "our") collects, uses, and shares information when you use **[App Name]** (the "App").
+**SUNTECH** ("we", "us", or "our") operates the **Sudoku** mobile application (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App.
 
-If you have questions, contact us at **[Contact Email]**.
+---
 
-## Summary
+### 1. Developer Details
+* **App Name:** Sudoku
+* **Developer Name:** SUNTECH
+* **Website:** https://gooogleplaays.github.io/com.suntech.sudoku/
 
-- The App does not require account creation.
-- The App may show ads using **Google AdMob** (via the `google_mobile_ads` SDK). When ads are shown, AdMob and its partners may collect certain device information for ad delivery, measurement, and fraud prevention.
-- We do not knowingly collect personal information from children. See **Children’s Privacy** below.
+---
 
-## Information We Collect
+### 2. Information Collection and Use
+We collect several different types of information to provide and improve our service to you:
 
-### Information you provide
+* **Usage Data:** We may collect information on how the App is accessed and used (such as gameplay statistics, device model, and operating system version).
+* **Device Identifiers:** When you access the App on a mobile device, we may collect unique device identifiers and diagnostic data.
 
-We do not require you to provide personal information to use the App (no registration or login).
+---
 
-### Automatically collected information
+### 3. Third-Party Services
+**Sudoku** may integrate third-party services (e.g., Google Play Services, AdMob) that collect information used to identify your device.
 
-When you use the App, some information may be collected automatically by the App and/or third-party services used by the App:
+For more details on how Google uses data, please review the [Google Privacy Policy](https://policies.google.com/privacy).
 
-- **Device information:** device model, operating system version, language, app version.
-- **Approximate location:** may be inferred from IP address by third-party services.
-- **Identifiers:** such as the Android Advertising ID (AAID) or other device identifiers (depending on your device settings and platform).
-- **Log data:** diagnostics and crash-related data (for example, timestamps, app events related to a crash).
+---
 
-## Advertising (Google AdMob)
+### 4. Data Security
+The security of your data is important to **SUNTECH**, but remember that no method of transmission over the Internet or method of electronic storage is 100% secure.
 
-The App may display advertisements provided by **Google AdMob**.
+---
 
-When ads are shown, Google and its partners may collect and use information such as:
+### 5. Children's Privacy
+Our App does not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and become aware that your child has provided us with personal data, please contact **SUNTECH** so we can delete the information.
 
-- Advertising ID / device identifiers
-- IP address (used to infer approximate location)
-- Ad interaction data (e.g., impressions, clicks)
-- Diagnostics and fraud-prevention signals
+---
 
-This information is processed by Google and its partners in accordance with their policies.
+### 6. Contact Us
+If you have any questions or suggestions regarding this Privacy Policy for **Sudoku**, please contact us at:
 
-- Google Privacy Policy: https://policies.google.com/privacy
-- Google Ads / AdMob: https://policies.google.com/technologies/ads
-
-### Personalized ads
-
-Depending on your region and device settings, ads may be personalized or non-personalized. You can generally control ad personalization in your Google account settings and/or device privacy settings.
-
-## How We Use Information
-
-We use information (directly or via service providers) to:
-
-- Provide and operate the App
-- Display and measure ads (when enabled)
-- Monitor stability and troubleshoot issues
-- Improve the App
-
-## Sharing of Information
-
-We do not sell your personal information.
-
-We may share information in these situations:
-
-- **With service providers** that help operate the App (for example, Google AdMob for advertising).
-- **For legal reasons** if required to comply with applicable laws, regulations, or legal process.
-
-## Data Retention
-
-We do not store personal information on our own servers for App use.
-
-Third-party services (such as AdMob) may retain data according to their own retention policies.
-
-## Security
-
-We take reasonable steps to protect information, but no method of transmission or storage is 100% secure.
-
-## Children’s Privacy
-
-The App is not intended for children under **13** (or the minimum age required in your jurisdiction) unless it is explicitly labeled as such.
-
-We do not knowingly collect personal information from children. If you believe a child has provided personal information, contact us and we will take appropriate steps.
-
-> Note: If you publish the App as “targeted to children” or “mixed audience” on Google Play, you must also ensure your ad setup complies with Google Play Families policies (e.g., only use families-certified ad SDK configurations).
-
-## Your Choices
-
-Depending on your device and region, you may be able to:
-
-- Reset or limit use of your Advertising ID
-- Opt out of ad personalization
-- Adjust device permissions and privacy settings
-
-## Changes to This Policy
-
-We may update this Privacy Policy from time to time. We will post the updated version and change the effective date above.
-
-## Contact Us
-
-**[Developer/Company Name]**
-
-Email: **[Contact Email]**
-
-(Optional) Website: **[Website URL]**
+* **Developer Name:** SUNTECH
+* **App Name:** Sudoku
+* **Support Email:** gooogleplaays@gmail.com
